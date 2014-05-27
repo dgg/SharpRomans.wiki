@@ -11,6 +11,6 @@ It is also able to parse roman numeral representations into romans numerals and 
 
 ***
 
-Installing SharpRomans
-Quickstart
-Specifications
+* [[Installing SharpRomans|Installation]]
+* [[Quickstart]]
+* [[Specifications]]
