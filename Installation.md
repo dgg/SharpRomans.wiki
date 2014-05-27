@@ -1,6 +1,7 @@
 # From Nuget
+[[SharpRomans.nuget.png]]
 
-And you are good to go.
+...and you are good to go.
 
 # From Source
 SharpRomans is really easy to compile:
