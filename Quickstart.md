@@ -49,6 +49,16 @@ _1928 = Convert.ToUInt16(nineteenTwentyEight);
 XXX = Convert.ToString(thirty);
 ```
 
+### Arithmetic operations
+
+``` C#
+RomanNumeral sixty = thirty.Plus(thirty);
+thirty = sixty.Minus(thirty);
+
+sixty = thirty + thirty;
+thirty = sixty - thirty;
+```
+
 # Roman Figures
 
 `RomanFigure` might not be the most used type for _SharpRomans_, but it is a pretty complete numeric type.
