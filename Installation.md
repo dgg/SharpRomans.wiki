@@ -1,5 +1,6 @@
 # From Nuget
-[[SharpRomans.nuget.png]]
+[[img/SharpRomans.nuget.png]]
+!(img/SharpRomans.nuget.png)
 
 ...and you are good to go.
 
