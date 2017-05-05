@@ -1,68 +1,41 @@
-# casting to number
+## Story: explicit casting
+ **As a library user**  
+ **I want to be able to explicitely cast a roman numeral**  
+ **So that I can get information about the numeral**  
 
+### number of a numeral
+  Given the roman numeral N  
+  When is casted to number  
+  Then the number is 0  
 
-__In order to__ get the value of numerals
+Tags: `RomanNumeral`, `Castings`, `to number`
+### number of a numeral
+  Given the roman numeral XI  
+  When is casted to number  
+  Then the number is 11  
 
-__As a__ library user
+Tags: `RomanNumeral`, `Castings`, `to number`
+### number of null
+  Given the roman numeral &#39;null&#39;  
+  When is casted to number  
+  Then throws argument exception  
 
-__I want__ to be able to explicitely cast a roman numeral
+Tags: `RomanNumeral`, `Castings`, `to number`
+### string of a numeral
+  Given the roman numeral N  
+  When is casted to string  
+  Then theStringIs  N  
 
-## number of a numeral
+Tags: `RomanNumeral`, `Castings`, `to number`
+### string of a numeral
+  Given the roman numeral XI  
+  When is casted to string  
+  Then theStringIs  XI  
 
-* __Given__ a roman numeral N
+Tags: `RomanNumeral`, `Castings`, `to number`
+### string of null
+  Given the roman numeral &#39;null&#39;  
+  When is casted to string  
+  Then theStringIs  &#39;null&#39;  
 
-* __When__ is casted to number
-
-* __Then__ the number is 0
-
-## number of a numeral
-
-* __Given__ a roman numeral XI
-
-* __When__ is casted to number
-
-* __Then__ the number is 11
-
-## number of null
-
-* __Given__ a roman numeral {NULL}
-
-* __When__ is casted to number
-
-* __Then__ throws argument exception
-
-
-
-
-# casting to string
-
-
-__In order to__ get the figures of numerals
-
-__As a__ library user
-
-__I want__ to be able to explicitely cast a roman numeral
-
-## string of a numeral
-
-* __Given__ a roman numeral N
-
-* __When__ is casted to string
-
-* __Then__ the string is N
-
-## string of a numeral
-
-* __Given__ a roman numeral XI
-
-* __When__ is casted to string
-
-* __Then__ the string is XI
-
-## string of null
-
-* __Given__ a roman numeral {NULL}
-
-* __When__ is casted to string
-
-* __Then__ the string is {NULL}
+Tags: `RomanNumeral`, `Castings`, `to number`
