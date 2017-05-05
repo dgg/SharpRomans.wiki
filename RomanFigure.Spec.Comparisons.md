@@ -1,268 +1,155 @@
-
-
-
-
-
-
-# compare to roman figure
-
-
-__In order to__ say that a figure is greater or lower than another figure
-
-__As a__ library user
-
-__I want__ compare a roman figure against another roman figure
-
-## one figure is greater than another
-
-* __Given__ the roman figure V
-
-* __When__ compared to I
-
-* __Then__ the result is greater than zero
-
-## one figure is less than another
-
-* __Given__ the roman figure I
-
-* __When__ compared to X
-
-* __Then__ the result is less than zero
-
-## one figure is equal to another
-
-* __Given__ the roman figure X
-
-* __When__ compared to X
-
-* __Then__ the result is zero
-
-## one figure is compared to NULL
-
-* __Given__ the roman figure X
-
-* __When__ compared to {NULL}
-
-* __Then__ the result is greater than zero
-
-
-
-
-# greater than or equal to roman figure
-
-
-__In order to__ say that a figure is greater than or equal to another figure
-
-__As a__ library user
-
-__I want__ apply a greater than or equal operator against another roman figure
-
-## one figure is greater than another
-
-* __Given__ the roman figure V
-
-* __When__ >= is evaluated against I
-
-* __Then__ is True
-
-## one figure is less than another
-
-* __Given__ the roman figure I
-
-* __When__ >= is evaluated against X
-
-* __Then__ is False
-
-## one figure is equal to another
-
-* __Given__ the roman figure X
-
-* __When__ >= is evaluated against X
-
-* __Then__ is True
-
-## one figure is compared to NULL
-
-* __Given__ the roman figure N
-
-* __When__ >= is evaluated against {NULL}
-
-* __Then__ is True
-
-## NULL is compared to a figure
-
-* __Given__ the roman figure {NULL}
-
-* __When__ >= is evaluated against N
-
-* __Then__ is False
-
-
-
-
-# greater than roman figure
-
-
-__In order to__ say that a figure is greater than another figure
-
-__As a__ library user
-
-__I want__ apply a greater than operator against another roman figure
-
-## one figure is greater than another
-
-* __Given__ the roman figure V
-
-* __When__ > is evaluated against I
-
-* __Then__ is True
-
-## one figure is less than another
-
-* __Given__ the roman figure I
-
-* __When__ > is evaluated against X
-
-* __Then__ is False
-
-## one figure is equal to another
-
-* __Given__ the roman figure X
-
-* __When__ > is evaluated against X
-
-* __Then__ is False
-
-## one figure is compared to NULL
-
-* __Given__ the roman figure N
-
-* __When__ > is evaluated against {NULL}
-
-* __Then__ is True
-
-## NULL is compared to a figure
-
-* __Given__ the roman figure {NULL}
-
-* __When__ > is evaluated against N
-
-* __Then__ is False
-
-
-
-
-# less than or equal to roman figure
-
-
-__In order to__ say that a figure is less than or equal to another figure
-
-__As a__ library user
-
-__I want__ apply a less than or equal operator against another roman figure
-
-## one figure is greater than another
-
-* __Given__ the roman figure V
-
-* __When__ <= is evaluated against I
-
-* __Then__ is False
-
-## one figure is less than another
-
-* __Given__ the roman figure I
-
-* __When__ <= is evaluated against X
-
-* __Then__ is True
-
-## one figure is equal to another
-
-* __Given__ the roman figure X
-
-* __When__ <= is evaluated against X
-
-* __Then__ is True
-
-## one figure is compared to NULL
-
-* __Given__ the roman figure N
-
-* __When__ <= is evaluated against {NULL}
-
-* __Then__ is False
-
-## NULL is compared to a figure
-
-* __Given__ the roman figure {NULL}
-
-* __When__ <= is evaluated against N
-
-* __Then__ is True
-
-
-
-
-# less than roman figure
-
-
-__In order to__ say that a figure is less than another figure
-
-__As a__ library user
-
-__I want__ apply a less than operator against another roman figure
-
-## one figure is greater than another
-
-* __Given__ the roman figure V
-
-* __When__ < is evaluated against I
-
-* __Then__ is False
-
-## one figure is greater than another
-
-* __Given__ the roman figure V
-
-* __When__ < is evaluated against I
-
-* __Then__ is False
-
-## one figure is less than another
-
-* __Given__ the roman figure I
-
-* __When__ < is evaluated against X
-
-* __Then__ is True
-
-## one figure is equal to another
-
-* __Given__ the roman figure X
-
-* __When__ < is evaluated against X
-
-* __Then__ is False
-
-## one figure is compared to NULL
-
-* __Given__ the roman figure N
-
-* __When__ < is evaluated against {NULL}
-
-* __Then__ is False
-
-## NULL is compared to a figure
-
-* __Given__ the roman figure {NULL}
-
-* __When__ < is evaluated against N
-
-* __Then__ is True
-
-
-
-
-
-
+## Story: compare roman figures
+ **As a library user**  
+ **I want to use comparison operators and methods**  
+ **So that I can tell the relative magnitude of two roman figures**  
+
+### NULL is compared to a figure
+  Given the roman figure &#39;null&#39;  
+  When &#39;&lt;=&#39; is evaluated against N  
+  Then is True  
+
+Tags: `RomanFigure`, `Comparisons`
+### NULL is compared to a figure
+  Given the roman figure &#39;null&#39;  
+  When &#39;&gt;=&#39; is evaluated against N  
+  Then is False  
+
+Tags: `RomanFigure`, `Comparisons`
+### NULL is compared to a figure
+  Given the roman figure &#39;null&#39;  
+  When &#39;&lt;&#39; is evaluated against N  
+  Then is True  
+
+Tags: `RomanFigure`, `Comparisons`
+### NULL is compared to a figure
+  Given the roman figure &#39;null&#39;  
+  When &#39;&gt;&#39; is evaluated against N  
+  Then is False  
+
+Tags: `RomanFigure`, `Comparisons`
+### one figure is compared to NULL
+  Given the roman figure N  
+  When &#39;&lt;=&#39; is evaluated against &#39;null&#39;  
+  Then is False  
+
+Tags: `RomanFigure`, `Comparisons`
+### one figure is compared to NULL
+  Given the roman figure N  
+  When &#39;&gt;=&#39; is evaluated against &#39;null&#39;  
+  Then is True  
+
+Tags: `RomanFigure`, `Comparisons`
+### one figure is compared to NULL
+  Given the roman figure X  
+  When compared to &#39;null&#39;  
+  Then the result is greater than zero  
+
+Tags: `RomanFigure`, `Comparisons`
+### one figure is compared to NULL
+  Given the roman figure N  
+  When &#39;&lt;&#39; is evaluated against &#39;null&#39;  
+  Then is False  
+
+Tags: `RomanFigure`, `Comparisons`
+### one figure is compared to NULL
+  Given the roman figure N  
+  When &#39;&gt;&#39; is evaluated against &#39;null&#39;  
+  Then is True  
+
+Tags: `RomanFigure`, `Comparisons`
+### one figure is equal to another
+  Given the roman figure X  
+  When &#39;&lt;=&#39; is evaluated against X  
+  Then is True  
+
+Tags: `RomanFigure`, `Comparisons`
+### one figure is equal to another
+  Given the roman figure X  
+  When &#39;&gt;=&#39; is evaluated against X  
+  Then is True  
+
+Tags: `RomanFigure`, `Comparisons`
+### one figure is equal to another
+  Given the roman figure X  
+  When compared to X  
+  Then the result is zero  
+
+Tags: `RomanFigure`, `Comparisons`
+### one figure is equal to another
+  Given the roman figure X  
+  When &#39;&lt;&#39; is evaluated against X  
+  Then is False  
+
+Tags: `RomanFigure`, `Comparisons`
+### one figure is equal to another
+  Given the roman figure X  
+  When &#39;&gt;&#39; is evaluated against X  
+  Then is False  
+
+Tags: `RomanFigure`, `Comparisons`
+### one figure is greater than another
+  Given the roman figure V  
+  When &#39;&lt;=&#39; is evaluated against I  
+  Then is False  
+
+Tags: `RomanFigure`, `Comparisons`
+### one figure is greater than another
+  Given the roman figure V  
+  When &#39;&gt;=&#39; is evaluated against I  
+  Then is True  
+
+Tags: `RomanFigure`, `Comparisons`
+### one figure is greater than another
+  Given the roman figure V  
+  When compared to I  
+  Then the result is greater than zero  
+
+Tags: `RomanFigure`, `Comparisons`
+### one figure is greater than another
+  Given the roman figure V  
+  When &#39;&lt;&#39; is evaluated against I  
+  Then is False  
+
+Tags: `RomanFigure`, `Comparisons`
+### one figure is greater than another
+  Given the roman figure V  
+  When &#39;&lt;&#39; is evaluated against I  
+  Then is False  
+
+Tags: `RomanFigure`, `Comparisons`
+### one figure is greater than another
+  Given the roman figure V  
+  When &#39;&gt;&#39; is evaluated against I  
+  Then is True  
+
+Tags: `RomanFigure`, `Comparisons`
+### one figure is less than another
+  Given the roman figure I  
+  When &#39;&lt;=&#39; is evaluated against X  
+  Then is True  
+
+Tags: `RomanFigure`, `Comparisons`
+### one figure is less than another
+  Given the roman figure I  
+  When &#39;&gt;=&#39; is evaluated against X  
+  Then is False  
+
+Tags: `RomanFigure`, `Comparisons`
+### one figure is less than another
+  Given the roman figure I  
+  When compared to X  
+  Then the result is less than zero  
+
+Tags: `RomanFigure`, `Comparisons`
+### one figure is less than another
+  Given the roman figure I  
+  When &#39;&lt;&#39; is evaluated against X  
+  Then is True  
+
+Tags: `RomanFigure`, `Comparisons`
+### one figure is less than another
+  Given the roman figure I  
+  When &#39;&gt;&#39; is evaluated against X  
+  Then is False  
+
+Tags: `RomanFigure`, `Comparisons`
