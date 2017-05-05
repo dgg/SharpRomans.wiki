@@ -1,76 +1,47 @@
+## Story: literals
+ **As a library user**  
+ **I want to be able to invoke a property on a roman figure**  
+ **So that I can get the literal of individual figures**  
 
+### character of a figure
+  Given the roman figure I  
+  When the literal is obtained  
+  Then the literal is I  
 
+Tags: `RomanFigure`, `Literal`
+### character of a figure
+  Given the roman figure V  
+  When the literal is obtained  
+  Then the literal is V  
 
+Tags: `RomanFigure`, `Literal`
+### character of a figure
+  Given the roman figure X  
+  When the literal is obtained  
+  Then the literal is X  
 
+Tags: `RomanFigure`, `Literal`
+### character of a figure
+  Given the roman figure L  
+  When the literal is obtained  
+  Then the literal is L  
 
+Tags: `RomanFigure`, `Literal`
+### character of a figure
+  Given the roman figure C  
+  When the literal is obtained  
+  Then the literal is C  
 
-# literals
+Tags: `RomanFigure`, `Literal`
+### character of a figure
+  Given the roman figure D  
+  When the literal is obtained  
+  Then the literal is D  
 
+Tags: `RomanFigure`, `Literal`
+### character of a figure
+  Given the roman figure M  
+  When the literal is obtained  
+  Then the literal is M  
 
-__In order to__ get the literal of individual figures
-
-__As a__ library user
-
-__I want__ to be able to invoke a method on a roman figure
-
-## character of a figure
-
-* __Given__ a roman figure I
-
-* __When__ the literal is obtained
-
-* __Then__ the literal is I
-
-## character of a figure
-
-* __Given__ a roman figure V
-
-* __When__ the literal is obtained
-
-* __Then__ the literal is V
-
-## character of a figure
-
-* __Given__ a roman figure X
-
-* __When__ the literal is obtained
-
-* __Then__ the literal is X
-
-## character of a figure
-
-* __Given__ a roman figure L
-
-* __When__ the literal is obtained
-
-* __Then__ the literal is L
-
-## character of a figure
-
-* __Given__ a roman figure C
-
-* __When__ the literal is obtained
-
-* __Then__ the literal is C
-
-## character of a figure
-
-* __Given__ a roman figure D
-
-* __When__ the literal is obtained
-
-* __Then__ the literal is D
-
-## character of a figure
-
-* __Given__ a roman figure M
-
-* __When__ the literal is obtained
-
-* __Then__ the literal is M
-
-
-
-
-
-
+Tags: `RomanFigure`, `Literal`
