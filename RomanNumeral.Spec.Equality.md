@@ -1,212 +1,131 @@
-# equality to roman numeral
-
-
-__In order to__ say that a numeral is equal to another numeral
-
-__As a__ library user
-
-__I want__ to use the equality operator against a roman numeral
-
-## a roman numeral is compared against the same roman numeral
-
-* __Given__ the roman numeral V
-
-* __When__ equal to V
-
-* __Then__ is True
-
-## a roman numeral is compared against not the same roman numeral
-
-* __Given__ the roman numeral V
-
-* __When__ equal to XV
-
-* __Then__ is False
-
-## a roman numeral is compared against null
-
-* __Given__ the roman numeral N
-
-* __When__ equal to {NULL}
-
-* __Then__ is False
-
-## null is compared against a roman numeral
-
-* __Given__ the roman numeral {NULL}
-
-* __When__ equal to N
-
-* __Then__ is False
-
-## null is compared against null
-
-* __Given__ the roman numeral {NULL}
-
-* __When__ equal to {NULL}
-
-* __Then__ is True
-
-
-
-
-# equatable to roman numeral
-
-
-__In order to__ say that a numeral is equal to another numeral
-
-__As a__ library user
-
-__I want__ to use IEquatable<RomanNumeral> methods against a roman numeral
-
-## a roman numeral is compared against the same roman numeral
-
-* __Given__ the roman numeral V
-
-* __When__ compared to V
-
-* __Then__ is True
-
-## a roman numeral is compared against not the same roman numeral
-
-* __Given__ the roman numeral V
-
-* __When__ compared to XV
-
-* __Then__ is False
-
-## a roman numeral is compared against null
-
-* __Given__ the roman numeral V
-
-* __When__ compared to {NULL}
-
-* __Then__ is False
-
-
-
-
-# non generic equals
-
-
-__In order to__ say that an object is equal to a roman numeral
-
-__As a__ library user
-
-__I want__ to use .Equals() against an object
-
-## a roman numeral is compared against a boxed short with the same value
-
-* __Given__ the roman numeral V
-
-* __When__ compared to 5
-
-* __Then__ is False
-
-## a roman numeral is compared against a boxed short with a different value
-
-* __Given__ the roman numeral V
-
-* __When__ compared to 10
-
-* __Then__ is False
-
-## a roman numeral is compared against the same objectified numeral
-
-* __Given__ the roman numeral V
-
-* __When__ compared to V
-
-* __Then__ is True
-
-## a roman numeral is compared against another objectified numeral
-
-* __Given__ the roman numeral V
-
-* __When__ compared to X
-
-* __Then__ is False
-
-## a roman numeral is compared against the same objectified figure
-
-* __Given__ the roman numeral V
-
-* __When__ compared to V
-
-* __Then__ is False
-
-## a roman numeral is compared against another objectified figure
-
-* __Given__ the roman numeral V
-
-* __When__ compared to C
-
-* __Then__ is False
-
-## a roman numeral is compared against null
-
-* __Given__ the roman numeral V
-
-* __When__ compared to {NULL}
-
-* __Then__ is False
-
-## a roman numeral is compared against a boxed int with the same value
-
-* __Given__ the roman numeral V
-
-* __When__ compared to 5
-
-* __Then__ is False
-
-
-
-
-# inequality to roman numeral
-
-
-__In order to__ say that a numeral is not equal to another numeral
-
-__As a__ library user
-
-__I want__ to use the inequality operator against a roman numeral
-
-## a roman numeral is compared against the same roman numeral
-
-* __Given__ the roman numeral V
-
-* __When__ not equal to V
-
-* __Then__ is False
-
-## a roman numeral is compared against not the same roman numeral
-
-* __Given__ the roman numeral V
-
-* __When__ not equal to XV
-
-* __Then__ is True
-
-## a roman numeral is compared against null
-
-* __Given__ the roman numeral V
-
-* __When__ not equal to {NULL}
-
-* __Then__ is True
-
-## null is compared against a roman numeral
-
-* __Given__ the roman numeral {NULL}
-
-* __When__ not equal to V
-
-* __Then__ is True
-
-## null is compared against null
-
-* __Given__ the roman numeral {NULL}
-
-* __When__ not equal to {NULL}
-
-* __Then__ is False
+## Story: roman numeral equality
+ **As a library user**  
+ **I want to use equality methods and operands**  
+ **So that I can check the equality of two roman numerals**  
+
+### a roman numeral is compared against a boxed int with the same value
+  Given the roman numeral V  
+  When compared to 5  
+  Then is False  
+
+Tags: `RomanNumeral`, `Equality`, `Non-generic`
+### a roman numeral is compared against a boxed short with a different value
+  Given the roman numeral V  
+  When compared to 10  
+  Then is False  
+
+Tags: `RomanNumeral`, `Equality`, `Non-generic`
+### a roman numeral is compared against a boxed short with the same value
+  Given the roman numeral V  
+  When compared to 5  
+  Then is False  
+
+Tags: `RomanNumeral`, `Equality`, `Non-generic`
+### a roman numeral is compared against another objectified figure
+  Given the roman numeral V  
+  When compared to C  
+  Then is False  
+
+Tags: `RomanNumeral`, `Equality`, `Non-generic`
+### a roman numeral is compared against another objectified numeral
+  Given the roman numeral V  
+  When compared to X  
+  Then is False  
+
+Tags: `RomanNumeral`, `Equality`, `Non-generic`
+### a roman numeral is compared against not the same roman numeral
+  Given the roman numeral V  
+  When compared to XV  
+  Then is False  
+
+Tags: `RomanNumeral`, `Equality`, `Non-generic`
+### a roman numeral is compared against not the same roman numeral
+  Given the roman numeral V  
+  When equal to XV  
+  Then is False  
+
+Tags: `RomanNumeral`, `Equality`, `Non-generic`
+### a roman numeral is compared against not the same roman numeral
+  Given the roman numeral V  
+  When not equal to XV  
+  Then is True  
+
+Tags: `RomanNumeral`, `Equality`, `Non-generic`
+### a roman numeral is compared against null
+  Given the roman numeral V  
+  When compared to &#39;null&#39;  
+  Then is False  
+
+Tags: `RomanNumeral`, `Equality`, `Non-generic`
+### a roman numeral is compared against null
+  Given the roman numeral N  
+  When equal to &#39;null&#39;  
+  Then is False  
+
+Tags: `RomanNumeral`, `Equality`, `Non-generic`
+### a roman numeral is compared against null
+  Given the roman numeral V  
+  When not equal to &#39;null&#39;  
+  Then is True  
+
+Tags: `RomanNumeral`, `Equality`, `Non-generic`
+### a roman numeral is compared against null
+  Given the roman numeral V  
+  When compared to &#39;null&#39;  
+  Then is False  
+
+Tags: `RomanNumeral`, `Equality`, `Non-generic`
+### a roman numeral is compared against the same objectified figure
+  Given the roman numeral V  
+  When compared to V  
+  Then is False  
+
+Tags: `RomanNumeral`, `Equality`, `Non-generic`
+### a roman numeral is compared against the same objectified numeral
+  Given the roman numeral V  
+  When compared to V  
+  Then is True  
+
+Tags: `RomanNumeral`, `Equality`, `Non-generic`
+### a roman numeral is compared against the same roman numeral
+  Given the roman numeral V  
+  When compared to V  
+  Then is True  
+
+Tags: `RomanNumeral`, `Equality`, `Non-generic`
+### a roman numeral is compared against the same roman numeral
+  Given the roman numeral V  
+  When equal to V  
+  Then is True  
+
+Tags: `RomanNumeral`, `Equality`, `Non-generic`
+### a roman numeral is compared against the same roman numeral
+  Given the roman numeral V  
+  When not equal to V  
+  Then is False  
+
+Tags: `RomanNumeral`, `Equality`, `Non-generic`
+### null is compared against a roman numeral
+  Given the roman numeral &#39;null&#39;  
+  When equal to N  
+  Then is False  
+
+Tags: `RomanNumeral`, `Equality`, `Non-generic`
+### null is compared against a roman numeral
+  Given the roman numeral &#39;null&#39;  
+  When not equal to V  
+  Then is True  
+
+Tags: `RomanNumeral`, `Equality`, `Non-generic`
+### null is compared against null
+  Given the roman numeral &#39;null&#39;  
+  When equal to &#39;null&#39;  
+  Then is True  
+
+Tags: `RomanNumeral`, `Equality`, `Non-generic`
+### null is compared against null
+  Given the roman numeral &#39;null&#39;  
+  When not equal to &#39;null&#39;  
+  Then is False  
+
+Tags: `RomanNumeral`, `Equality`, `Non-generic`
