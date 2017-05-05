@@ -1,32 +1,23 @@
-# roman numeral figures
+## Story: creation of roman numerals
+ **As a library user**  
+ **I want to access a list of the figures that make up the roman numeral.**  
+ **So that I can convert an arabic numeral to a roman numeral**  
 
+### multiple-figures
+  Given the arabic numeral 75  
+  When the roman numeral is instantiated  
+  Then is a roman numeral with figures LXXV  
 
-__In order to__ convert an arabic numeral to a roman numeral
+Tags: `RomanNumeral`, `Figures`
+### single-figure
+  Given the arabic numeral 50  
+  When the roman numeral is instantiated  
+  Then is a roman numeral with figures L  
 
-__As a__ library user
+Tags: `RomanNumeral`, `Figures`
+### zero
+  Given the arabic numeral 0  
+  When the roman numeral is instantiated  
+  Then is a roman numeral with figures N  
 
-__I want__ to access a list of the figures that make up the roman numeral.
-
-## zero
-
-* __Given__ an arabic numeral 0
-
-* __When__ the roman numeral is instantiated
-
-* __Then__ is a roman numeral with figures N
-
-## single-figure
-
-* __Given__ an arabic numeral 50
-
-* __When__ the roman numeral is instantiated
-
-* __Then__ is a roman numeral with figures L
-
-## multiple-figures
-
-* __Given__ an arabic numeral 75
-
-* __When__ the roman numeral is instantiated
-
-* __Then__ is a roman numeral with figures LXXV
+Tags: `RomanNumeral`, `Figures`
