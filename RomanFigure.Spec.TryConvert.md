@@ -1,52 +1,26 @@
+## Story: try convert a number
+ **As a library user**  
+ **I want to be able to try to convert a number**  
+ **So that I can try to get a figure instance**  
 
+### convert a defined figure
+  Given the number 10  
+  When the number is converted  
+  Then the result is True  
+  And the figure is X  
 
+Tags: `RomanFigure`, `TryConvert`
+### convert an undefined figure
+  Given the number 11  
+  When the number is converted  
+  Then the result is False  
+  And the figure is &#39;null&#39;  
 
+Tags: `RomanFigure`, `TryConvert`
+### figures are unique
+  Given the number 10  
+  When the number is converted  
+  the number 10 is converted again  
+  Then is the same figure  
 
-
-
-# try convert a number
-
-
-
-
-__In order to__ try to get a figure instance
-
-__As a__ library user
-
-__I want__ to be able to try to convert a number
-
-## convert a defined figure
-
-* __Given__ a number 10
-
-* __When__ the number is converted
-
-* __Then__ the result is True
-
-	* __And__ the figure is X
-
-## convert an undefined figure
-
-* __Given__ a number 11
-
-* __When__ the number is converted
-
-* __Then__ the result is False
-
-	* __And__ the figure is {NULL}
-
-## figures are unique
-
-* __Given__ a number 10
-
-* __When__ the number is converted
-
-	* __And__ the number 10 is converted again
-
-* __Then__ is the same figure
-
-
-
-
-
-
+Tags: `RomanFigure`, `TryConvert`
