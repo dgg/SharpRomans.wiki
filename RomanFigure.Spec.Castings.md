@@ -1,116 +1,59 @@
-
-
-
-
-
-
-# casting to char
-
-
-__In order to__ get the character of individual figures
-
-__As a__ library user
-
-__I want__ to be able to explicitely cast a roman figure
-
-## character of a figure
-
-* __Given__ a roman figure N
-
-* __When__ is casted to char
-
-* __Then__ the character is N
-
-## character of a figure
-
-* __Given__ a roman figure X
-
-* __When__ is casted to char
-
-* __Then__ the character is X
-
-## character of null
-
-* __Given__ a roman figure {NULL}
-
-* __When__ is casted to char
-
-* __Then__ throws argument exception
-
-
-
-
-# casting to number
-
-
-__In order to__ get the value of individual figures
-
-__As a__ library user
-
-__I want__ to be able to explicitely cast a roman figure
-
-## number of a figure
-
-* __Given__ a roman figure N
-
-* __When__ is casted to number
-
-* __Then__ the number is 0
-
-## number of a figure
-
-* __Given__ a roman figure X
-
-* __When__ is casted to number
-
-* __Then__ the number is 10
-
-## number of null
-
-* __Given__ a roman figure {NULL}
-
-* __When__ is casted to number
-
-* __Then__ throws argument exception
-
-
-
-
-# casting to string
-
-
-__In order to__ get the text of individual figures
-
-__As a__ library user
-
-__I want__ to be able to explicitely cast a roman figure
-
-## string of a figure
-
-* __Given__ a roman figure N
-
-* __When__ is casted to string
-
-* __Then__ the string is N
-
-## string of a figure
-
-* __Given__ a roman figure X
-
-* __When__ is casted to string
-
-* __Then__ the string is X
-
-## number of null
-
-* __Given__ a roman figure {NULL}
-
-* __When__ is casted to string
-
-* __Then__ the string is {NULL}
-
-
-
-
-
-
+## Story: explicit casting
+ **As a library user**  
+ **I want to be able to explicitely cast a roman figure**  
+ **So that I can extract information of individual figures**  
+
+### character of a figure
+  Given the roman figure N  
+  When is casted to char  
+  Then the character is N  
+
+Tags: `RomanFigure`, `Castings`
+### character of a figure
+  Given the roman figure X  
+  When is casted to char  
+  Then the character is X  
+
+Tags: `RomanFigure`, `Castings`
+### character of null
+  Given the roman figure &#39;null&#39;  
+  When is casted to char  
+  Then throws argument exception  
+
+Tags: `RomanFigure`, `Castings`
+### number of a figure
+  Given the roman figure N  
+  When is casted to number  
+  Then the number is 0  
+
+Tags: `RomanFigure`, `Castings`
+### number of a figure
+  Given the roman figure X  
+  When is casted to number  
+  Then the number is 10  
+
+Tags: `RomanFigure`, `Castings`
+### number of null
+  Given the roman figure &#39;null&#39;  
+  When is casted to string  
+  Then the string is &#39;null&#39;  
+
+Tags: `RomanFigure`, `Castings`
+### number of null
+  Given the roman figure &#39;null&#39;  
+  When is casted to number  
+  Then throws argument exception  
+
+Tags: `RomanFigure`, `Castings`
+### string of a figure
+  Given the roman figure N  
+  When is casted to string  
+  Then the string is N  
+
+Tags: `RomanFigure`, `Castings`
+### string of a figure
+  Given the roman figure X  
+  When is casted to string  
+  Then the string is X  
+
+Tags: `RomanFigure`, `Castings`
