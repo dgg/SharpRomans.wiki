@@ -1,56 +1,41 @@
-# roman numerals boundaries
+## Story: roman numerals boundaries
+ **As a library user**  
+ **I want to be able to invoke methods taking the arabic number a argument**  
+ **So that I can verify whether an arabic numeral can be converted into a roman numeral**  
 
+### assert a negative number
+  Given the arabic numeral -1  
+  When the numeral is asserted  
+  Then a range exception is thrown  
 
-__In order to__ verify whether an arabic numeral can be converted into a roman numeral
+Tags: `RomanNumeral`, `Boundaries`
+### assert a number in range
+  Given the arabic numeral 20  
+  When the numeral is asserted  
+  Then no exception is raised  
 
-__As a__ library user
+Tags: `RomanNumeral`, `Boundaries`
+### assert an overflowing number
+  Given the arabic numeral 4001  
+  When the numeral is asserted  
+  Then a range exception is thrown  
 
-__I want__ to be able to invoke methods taking the arabic number a argument
+Tags: `RomanNumeral`, `Boundaries`
+### check a negative number
+  Given the arabic numeral -1  
+  When the numeral is checked  
+  Then the result is False  
 
-## check a number in range
+Tags: `RomanNumeral`, `Boundaries`
+### check a number in range
+  Given the arabic numeral 20  
+  When the numeral is checked  
+  Then the result is True  
 
-* __Given__ an arabic numeral 20
+Tags: `RomanNumeral`, `Boundaries`
+### check an overflowing number
+  Given the arabic numeral 4001  
+  When the numeral is checked  
+  Then the result is False  
 
-* __When__ the numeral is checked
-
-* __Then__ the result is True
-
-## check a negative number
-
-* __Given__ an arabic numeral -1
-
-* __When__ the numeral is checked
-
-* __Then__ the result is False
-
-## check an overflowing number
-
-* __Given__ an arabic numeral 4001
-
-* __When__ the numeral is checked
-
-* __Then__ the result is False
-
-## assert a number in range
-
-* __Given__ an arabic numeral 20
-
-* __When__ the numeral is asserted
-
-* __Then__ no exception is raised
-
-## assert a negative number
-
-* __Given__ an arabic numeral -1
-
-* __When__ the numeral is asserted
-
-* __Then__ a range exception is thrown
-
-## assert an overflowing number
-
-* __Given__ an arabic numeral 4001
-
-* __When__ the numeral is asserted
-
-* __Then__ a range exception is thrown
+Tags: `RomanNumeral`, `Boundaries`
