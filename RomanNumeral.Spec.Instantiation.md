@@ -1,90 +1,53 @@
-# roman numerals instances
+## Story: creation of roman numerals
+ **As a library user**  
+ **I want to be able to create an instance of a roman numeral from an arabic number or have direct access to peculiar numerals**  
+ **So that I can have an instance of a roman numeral**  
 
+### max
+  the &#39;Max&#39; roman numeral  
+  When it is accessed  
+  Then is a roman numeral with value 3999  
 
-__In order to__ have easy access to peculiar roman numerals
+Tags: `RomanNumeral`, `Creation`, `Peculiar`
+### min
+  the &#39;Min&#39; roman numeral  
+  When it is accessed  
+  Then is a roman numeral with value 0  
 
-__As a__ library user
+Tags: `RomanNumeral`, `Creation`, `Peculiar`
+### multiple-figures
+  Given the arabic numeral 75  
+  When the roman numeral is instantiated  
+  Then is a roman numeral with value 75  
 
-__I want__ to be able to obtain instances from the roman numeral itself
+Tags: `RomanNumeral`, `Creation`, `Peculiar`
+### negative number
+  Given the arabic numeral -20  
+  When the roman numeral is instantiating  
+  Then a range exception is thrown  
 
-## zero
+Tags: `RomanNumeral`, `Creation`, `Peculiar`
+### overflowing number
+  Given the arabic numeral 4001  
+  When the roman numeral is instantiating  
+  Then a range exception is thrown  
 
-* __Given__ the Zero roman numeral
+Tags: `RomanNumeral`, `Creation`, `Peculiar`
+### single-figure
+  Given the arabic numeral 50  
+  When the roman numeral is instantiated  
+  Then is a roman numeral with value 50  
 
-* __When__ it is accessed
+Tags: `RomanNumeral`, `Creation`, `Peculiar`
+### zero
+  Given the arabic numeral 0  
+  When the roman numeral is instantiated  
+  Then is a roman numeral with value 0  
 
-* __Then__ is a roman numeral with value 0
+Tags: `RomanNumeral`, `Creation`, `Peculiar`
+### zero
+  the &#39;Zero&#39; roman numeral  
+  When it is accessed  
+  Then is a roman numeral with value 0  
 
-## min
-
-* __Given__ the Min roman numeral
-
-* __When__ it is accessed
-
-* __Then__ is a roman numeral with value 0
-
-## max
-
-* __Given__ the Max roman numeral
-
-* __When__ it is accessed
-
-* __Then__ is a roman numeral with value 3999
-
-
-
-
-# roman numerals creation
-
-
-__In order to__ convert an arabic numeral to a roman numeral
-
-__As a__ library user
-
-__I want__ to be able to create an instance of a roman numeral from an arabic number
-
-## negative number
-
-* __Given__ an arabic numeral -20
-
-* __When__ the roman numeral is instantiating
-
-* __Then__ a range exception is thrown
-
-## overflowing number
-
-* __Given__ an arabic numeral 4001
-
-* __When__ the roman numeral is instantiating
-
-* __Then__ a range exception is thrown
-
-## zero
-
-* __Given__ an arabic numeral 0
-
-* __When__ the roman numeral is instantiated
-
-* __Then__ is a roman numeral with value 0
-
-## single-figure
-
-* __Given__ an arabic numeral 50
-
-* __When__ the roman numeral is instantiated
-
-* __Then__ is a roman numeral with value 50
-
-## multiple-figures
-
-* __Given__ an arabic numeral 75
-
-* __When__ the roman numeral is instantiated
-
-* __Then__ is a roman numeral with value 75
-
-
-
-
-
-
+Tags: `RomanNumeral`, `Creation`, `Peculiar`
