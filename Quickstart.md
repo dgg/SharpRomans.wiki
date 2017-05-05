@@ -42,13 +42,6 @@ _1928 = (ushort) nineteenTwentyEight;
 XXX = (string) thirty;
 ```
 
-### Conversions
-
-``` C#
-_1928 = Convert.ToUInt16(nineteenTwentyEight);
-XXX = Convert.ToString(thirty);
-```
-
 ### Arithmetic operations
 
 ``` C#
@@ -109,11 +102,4 @@ _false = ten == five;
 ``` C#
 _5 = (ushort) five;
 V = (char) five;		
-```
-
-### Conversions
-
-``` C#
-_5 = Convert.ToUInt16(five);
-V = Convert.ToChar(five); 
 ```
