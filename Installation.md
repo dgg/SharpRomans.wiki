@@ -12,7 +12,7 @@ SharpRomans is really easy to compile.
 1. Open `SharpRomans.sln` in Visual Studio 2017
 1. _Build solution_
 
-* Assemblies to reference are available from `{project_root}/src/SharpRomans/bin/{configuration}/netstandard1.3`
+* Assemblies to reference are available from `{project_root}/src/SharpRomans/bin/{configuration}/netstandard1.1`
 
 ## With another netcore-supported platform
 1. Clone the repository
@@ -21,7 +21,7 @@ SharpRomans is really easy to compile.
 {project_root} $ dotnet restore
 {project_root} $ dotnet build src/SharpRomans
 ```
-* Assemblies to reference are available from `{project_root}/src/SharpRomans/bin/{configuration}/netstandard1.3`
+* Assemblies to reference are available from `{project_root}/src/SharpRomans/bin/{configuration}/netstandard1.1`
 
 <br/><br/>
 But it is just as easy to build (compile, run unit tests and generate reports and packages):
@@ -48,5 +48,5 @@ You are left to use _dotnet_ commands to run tests and pack the artifacts.
 {project_root} $ dotnet pack src/SharpRomans
 ```
 
-* Assemblies are in `{project_root}/src/SharpRomans/bin/{configuration}/netstandard1.3`
+* Assemblies are in `{project_root}/src/SharpRomans/bin/{configuration}/netstandard1.1`
 * NuGet package in `{project_root}/src/SharpRomans/bin/{configuration}/`
