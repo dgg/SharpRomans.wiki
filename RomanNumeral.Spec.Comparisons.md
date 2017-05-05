@@ -1,248 +1,149 @@
-# compare to roman numeral
-
-
-__In order to__ say that a roman numeral is greater or lower than another roman numeral
-
-__As a__ library user
-
-__I want__ compare a roman numeral against another roman numeral
-
-## one numeral is greater than another
-
-* __Given__ the roman numeral V
-
-* __When__ compared to I
-
-* __Then__ is greater than zero
-
-## one numeral is less than another
-
-* __Given__ the roman numeral I
-
-* __When__ compared to X
-
-* __Then__ is less than zero
-
-## one numeral is equal to another
-
-* __Given__ the roman numeral X
-
-* __When__ compared to X
-
-* __Then__ is zero
-
-## one figure is compared to NULL
-
-* __Given__ the roman numeral N
-
-* __When__ compared to {NULL}
-
-* __Then__ is greater than zero
-
-
-
-
-# greater than or equal to roman numeral
-
-
-__In order to__ say that a numeral is greater than or equal to another numeral
-
-__As a__ library user
-
-__I want__ apply a greater than or equal operator against another roman numeral
-
-## one numeral is greater than another
-
-* __Given__ the roman numeral V
-
-* __When__ >= is evaluated against I
-
-* __Then__ is True
-
-## one numeral is less than another
-
-* __Given__ the roman numeral I
-
-* __When__ >= is evaluated against XI
-
-* __Then__ is False
-
-## one numeral is equal to another
-
-* __Given__ the roman numeral XI
-
-* __When__ >= is evaluated against XI
-
-* __Then__ is True
-
-## one numeral is compared to NULL
-
-* __Given__ the roman numeral N
-
-* __When__ > is evaluated against {NULL}
-
-* __Then__ is True
-
-## NULL is compared to a numeral
-
-* __Given__ the roman numeral {NULL}
-
-* __When__ >= is evaluated against N
-
-* __Then__ is False
-
-
-
-
-# greater than roman numeral
-
-
-__In order to__ say that a numeral is greater than another numeral
-
-__As a__ library user
-
-__I want__ apply a greater than operator against another roman numeral
-
-## one numeral is greater than another
-
-* __Given__ the roman numeral V
-
-* __When__ > is evaluated against I
-
-* __Then__ is True
-
-## one numeral is less than another
-
-* __Given__ the roman numeral N
-
-* __When__ > is evaluated against I
-
-* __Then__ is False
-
-## one numeral is equal to another
-
-* __Given__ the roman numeral X
-
-* __When__ > is evaluated against X
-
-* __Then__ is False
-
-## one numeral is compared to NULL
-
-* __Given__ the roman numeral N
-
-* __When__ > is evaluated against {NULL}
-
-* __Then__ is True
-
-## NULL is compared to a numeral
-
-* __Given__ the roman numeral {NULL}
-
-* __When__ > is evaluated against N
-
-* __Then__ is False
-
-
-
-
-# Lless than or equal to roman numeral
-
-
-__In order to__ say that a numeral is less than or equal to another numeral
-
-__As a__ library user
-
-__I want__ apply a less than or equal operator against another roman numeral
-
-## one numeral is greater than another
-
-* __Given__ the roman numeral V
-
-* __When__ <= is evaluated against I
-
-* __Then__ is False
-
-## one numeral is less than another
-
-* __Given__ the roman numeral I
-
-* __When__ <= is evaluated against X
-
-* __Then__ is True
-
-## one numeral is equal to another
-
-* __Given__ the roman numeral X
-
-* __When__ <= is evaluated against X
-
-* __Then__ is True
-
-## one numeral is compared to NULL
-
-* __Given__ the roman numeral N
-
-* __When__ <= is evaluated against {NULL}
-
-* __Then__ is False
-
-## NULL is compared to a numeral
-
-* __Given__ the roman numeral {NULL}
-
-* __When__ <= is evaluated against N
-
-* __Then__ is True
-
-
-
-
-# less than roman numeral
-
-
-__In order to__ say that a numeral is less than another numeral
-
-__As a__ library user
-
-__I want__ apply a less than operator against another roman numeral
-
-## one numeral is greater than another
-
-* __Given__ the roman numeral V
-
-* __When__ < is evaluated against I
-
-* __Then__ is False
-
-## one numeral is less than another
-
-* __Given__ the roman numeral I
-
-* __When__ < is evaluated against X
-
-* __Then__ is True
-
-## one numeral is equal to another
-
-* __Given__ the roman numeral X
-
-* __When__ < is evaluated against X
-
-* __Then__ is False
-
-## one numeral is compared to NULL
-
-* __Given__ the roman numeral N
-
-* __When__ < is evaluated against {NULL}
-
-* __Then__ is False
-
-## NULL is compared to a numeral
-
-* __Given__ the roman numeral {NULL}
-
-* __When__ < is evaluated against N
-
-* __Then__ is True
+## Story: roman numeral comparison
+ **As a library user**  
+ **I want to use comparison methods and operators**  
+ **So that I can tell the larger of two roman numerals**  
+
+### NULL is compared to a numeral
+  Given the roman numeral &#39;null&#39;  
+  &#39;&lt;&#39; is evaluated against N  
+  Then is True  
+
+Tags: `RomanNumeral`, `Comparisons`, `less than`
+### NULL is compared to a numeral
+  Given the roman numeral &#39;null&#39;  
+  &#39;&lt;=&#39; is evaluated against N  
+  Then is True  
+
+Tags: `RomanNumeral`, `Comparisons`, `less than`
+### NULL is compared to a numeral
+  Given the roman numeral &#39;null&#39;  
+  &#39;&gt;=&#39; is evaluated against N  
+  Then is False  
+
+Tags: `RomanNumeral`, `Comparisons`, `less than`
+### NULL is compared to a numeral
+  Given the roman numeral &#39;null&#39;  
+  &#39;&gt;&#39; is evaluated against N  
+  Then is False  
+
+Tags: `RomanNumeral`, `Comparisons`, `less than`
+### one figure is compared to NULL
+  Given the roman numeral N  
+  When compared to &#39;null&#39;  
+  Then is greater than zero  
+
+Tags: `RomanNumeral`, `Comparisons`, `less than`
+### one numeral is compared to NULL
+  Given the roman numeral N  
+  &#39;&lt;&#39; is evaluated against &#39;null&#39;  
+  Then is False  
+
+Tags: `RomanNumeral`, `Comparisons`, `less than`
+### one numeral is compared to NULL
+  Given the roman numeral N  
+  &#39;&lt;=&#39; is evaluated against &#39;null&#39;  
+  Then is False  
+
+Tags: `RomanNumeral`, `Comparisons`, `less than`
+### one numeral is compared to NULL
+  Given the roman numeral N  
+  &#39;&gt;&#39; is evaluated against &#39;null&#39;  
+  Then is True  
+
+Tags: `RomanNumeral`, `Comparisons`, `less than`
+### one numeral is compared to NULL
+  Given the roman numeral N  
+  &#39;&gt;&#39; is evaluated against &#39;null&#39;  
+  Then is True  
+
+Tags: `RomanNumeral`, `Comparisons`, `less than`
+### one numeral is equal to another
+  Given the roman numeral X  
+  &#39;&lt;&#39; is evaluated against X  
+  Then is False  
+
+Tags: `RomanNumeral`, `Comparisons`, `less than`
+### one numeral is equal to another
+  Given the roman numeral X  
+  &#39;&lt;=&#39; is evaluated against X  
+  Then is True  
+
+Tags: `RomanNumeral`, `Comparisons`, `less than`
+### one numeral is equal to another
+  Given the roman numeral XI  
+  &#39;&gt;=&#39; is evaluated against XI  
+  Then is True  
+
+Tags: `RomanNumeral`, `Comparisons`, `less than`
+### one numeral is equal to another
+  Given the roman numeral X  
+  When compared to X  
+  Then is zero  
+
+Tags: `RomanNumeral`, `Comparisons`, `less than`
+### one numeral is equal to another
+  Given the roman numeral X  
+  &#39;&gt;&#39; is evaluated against X  
+  Then is False  
+
+Tags: `RomanNumeral`, `Comparisons`, `less than`
+### one numeral is greater than another
+  Given the roman numeral V  
+  &#39;&lt;&#39; is evaluated against I  
+  Then is False  
+
+Tags: `RomanNumeral`, `Comparisons`, `less than`
+### one numeral is greater than another
+  Given the roman numeral V  
+  &#39;&lt;=&#39; is evaluated against I  
+  Then is False  
+
+Tags: `RomanNumeral`, `Comparisons`, `less than`
+### one numeral is greater than another
+  Given the roman numeral V  
+  &#39;&gt;=&#39; is evaluated against I  
+  Then is True  
+
+Tags: `RomanNumeral`, `Comparisons`, `less than`
+### one numeral is greater than another
+  Given the roman numeral V  
+  When compared to I  
+  Then is greater than zero  
+
+Tags: `RomanNumeral`, `Comparisons`, `less than`
+### one numeral is greater than another
+  Given the roman numeral V  
+  &#39;&gt;&#39; is evaluated against I  
+  Then is True  
+
+Tags: `RomanNumeral`, `Comparisons`, `less than`
+### one numeral is less than another
+  Given the roman numeral I  
+  &#39;&lt;&#39; is evaluated against X  
+  Then is True  
+
+Tags: `RomanNumeral`, `Comparisons`, `less than`
+### one numeral is less than another
+  Given the roman numeral I  
+  &#39;&lt;=&#39; is evaluated against X  
+  Then is True  
+
+Tags: `RomanNumeral`, `Comparisons`, `less than`
+### one numeral is less than another
+  Given the roman numeral I  
+  &#39;&gt;=&#39; is evaluated against XI  
+  Then is False  
+
+Tags: `RomanNumeral`, `Comparisons`, `less than`
+### one numeral is less than another
+  Given the roman numeral I  
+  When compared to X  
+  Then is less than zero  
+
+Tags: `RomanNumeral`, `Comparisons`, `less than`
+### one numeral is less than another
+  Given the roman numeral N  
+  &#39;&gt;&#39; is evaluated against I  
+  Then is False  
+
+Tags: `RomanNumeral`, `Comparisons`, `less than`
