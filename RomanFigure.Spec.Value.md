@@ -1,78 +1,47 @@
+## Story: Value tester
+ **As a library user**  
+ **I want to be able to invoke a property on a roman figure**  
+ **So that I can get the integral values of individual figures**  
 
+### value of a figure
+  Given the roman figure I  
+  When the value is obtained  
+  Then the value is 1  
 
+Tags: `RomanFigure`, `Value`
+### value of a figure
+  Given the roman figure V  
+  When the value is obtained  
+  Then the value is 5  
 
+Tags: `RomanFigure`, `Value`
+### value of a figure
+  Given the roman figure X  
+  When the value is obtained  
+  Then the value is 10  
 
+Tags: `RomanFigure`, `Value`
+### value of a figure
+  Given the roman figure L  
+  When the value is obtained  
+  Then the value is 50  
 
+Tags: `RomanFigure`, `Value`
+### value of a figure
+  Given the roman figure C  
+  When the value is obtained  
+  Then the value is 100  
 
-# values
+Tags: `RomanFigure`, `Value`
+### value of a figure
+  Given the roman figure D  
+  When the value is obtained  
+  Then the value is 500  
 
+Tags: `RomanFigure`, `Value`
+### value of a figure
+  Given the roman figure M  
+  When the value is obtained  
+  Then the value is 1000  
 
-
-
-__In order to__ get the integral values of individual figures
-
-__As a__ library user
-
-__I want__ to be able to invoke a method on a roman figure
-
-## value of a figure
-
-* __Given__ a roman figure I
-
-* __When__ the value is obtained
-
-* __Then__ the value is 1
-
-## value of a figure
-
-* __Given__ a roman figure V
-
-* __When__ the value is obtained
-
-* __Then__ the value is 5
-
-## value of a figure
-
-* __Given__ a roman figure X
-
-* __When__ the value is obtained
-
-* __Then__ the value is 10
-
-## value of a figure
-
-* __Given__ a roman figure L
-
-* __When__ the value is obtained
-
-* __Then__ the value is 50
-
-## value of a figure
-
-* __Given__ a roman figure C
-
-* __When__ the value is obtained
-
-* __Then__ the value is 100
-
-## value of a figure
-
-* __Given__ a roman figure D
-
-* __When__ the value is obtained
-
-* __Then__ the value is 500
-
-## value of a figure
-
-* __Given__ a roman figure M
-
-* __When__ the value is obtained
-
-* __Then__ the value is 1000
-
-
-
-
-
-
+Tags: `RomanFigure`, `Value`
